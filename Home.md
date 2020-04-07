@@ -1,4 +1,4 @@
-### Incremental Wall Wikipedia
+# Incremental Wall Wikipedia
 
 (This wiki will be updated/modified as balancing occurs.)
 

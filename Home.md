@@ -26,7 +26,7 @@
 **Stats:** This feature toggles game save statistics. It allows you to see many different aspects of your game save update in real-time, such as your total Increment collected and your total Prestige Points.
 
 ## Automation
-**Automate Inc:** WIP  
+**Automate Inc:** When enabled, the *Increment* button  
 **Automate Inc 1:** WIP  
 **Automate Inc 2:** WIP  
 **Automate Inc 3:** WIP  

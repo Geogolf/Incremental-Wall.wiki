@@ -1,6 +1,9 @@
 # Incremental-Wall Wiki
 ## Increments
-**Increment: **T
+**Increment:** Text  
+**Increment 1:** Text  
+**Increment 2:** Text  
+**Increment 3:** Text
 ## Options
 ## Automation
 ## Scaling

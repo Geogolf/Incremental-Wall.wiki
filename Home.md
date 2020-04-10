@@ -5,7 +5,7 @@
 **Increment 2:** WIP  
 **Increment 3:** WIP  
 ## Options
-**Export:** This feature provides you with an encrypted string to be stored somewhere in case something goes wrong with your game save. It can also help the developers fix your game save in some cases, so remember to keep it somewhere!
+**Export:** This feature provides you with an encrypted string to be stored somewhere in case something goes wrong with your game save. It can also help the developers fix your game save in some cases, so remember to keep it somewhere! /
 **Import:** This feature allows you to paste the encrypted string you received through exporting and retrieve your game save in case it bugged out or disappeared.
 **Reset:** This feature should not be used unless you want to restart the game completely. In other words, it resets your game completely by wiping your save.  
 **Discord:** This button will redirect you to the 'Geo Hub' discord server where you can interact with the developers, testers and players. If you want to know what is happening with Incremental Wall at all times, this is a must!  

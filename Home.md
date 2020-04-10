@@ -26,10 +26,16 @@
 **Stats:** This feature toggles game save statistics. It allows you to see many different aspects of your game save update in real-time, such as your total Increment collected and your total Prestige Points.
 
 ## Automation
-**Automate Inc:** When enabled, the *Increment* button  
-**Automate Inc 1:** WIP  
-**Automate Inc 2:** WIP  
-**Automate Inc 3:** WIP  
+**Automate Inc:** When enabled, the *Increment* button is clicked automatically. The speed at which it is clicked depends on your *Challenge 1* level. The base speed is 41ms or 25 clicks/second.
+***
+
+**Automate Inc 1:** When enabled, the *Increment 1* button is clicked automatically. This automater purchases an *Increment 1* level as soon as you have the Increment required.
+***
+  
+**Automate Inc 2:** When enabled, the *Increment 2* button is clicked automatically. This automater only purchases an *Increment 2* level once you have 10x the amount of Increment required. 
+***
+
+**Automate Inc 3:** When enabled, the *Increment 3* button is clicked automatically. This automater purchases an *Increment 3* level as soon as you have the Increment required.
 ## Scaling
 **Scale 1:** WIP  
 **Scale 2:** WIP  
@@ -37,5 +43,13 @@
 **Scale 8:** WIP  
 ## Prestige
 ### Upgrades
+**Upgrade 1:** WIP
+**Upgrade 2:** WIP
+**Upgrade 3:** WIP
 ### Challenges
+**Challenge 1:** WIP
+**Challenge 2:** WIP
 ### Pincrements
+**Pincrement 1:** WIP
+**Pincrement 2:** WIP
+**Pincrement 3:** WIP

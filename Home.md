@@ -1,9 +1,9 @@
 # Incremental-Wall Wiki
 ## Increments
-**Increment:** WIP  
-**Increment 1:** WIP  
-**Increment 2:** WIP  
-**Increment 3:** WIP  
+**Increment:** Increment/click.  
+**Increment 1:** Adds to *Increment*.  
+**Increment 2:** Multiplies *Increment 1*.  
+**Increment 3:** Increase the Exponent.  
 ## Options
 **Export:** This feature provides you with an encrypted string to be stored somewhere in case something goes wrong with your game save. It can also help the developers fix your game save in some cases, so remember to keep it somewhere!
 ***

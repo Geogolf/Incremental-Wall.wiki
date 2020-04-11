@@ -29,10 +29,10 @@
 **Automate Inc:** When enabled, the *Increment* button is clicked automatically. The speed at which it is clicked depends on your *Challenge 1* level. The base speed is 41ms or 25 clicks/second.
 ***
 
-**Automate Inc 1:** When enabled, the *Increment 1* button is clicked automatically. This automater purchases an *Increment 1* level as soon as you have the Increment required.
+**Automate Inc 1:** When enabled, the *Increment 2* button is clicked automatically. This automater only purchases an *Increment 2* level once you have 10x the amount of Increment required. 
 ***
-  
-**Automate Inc 2:** When enabled, the *Increment 2* button is clicked automatically. This automater only purchases an *Increment 2* level once you have 10x the amount of Increment required. 
+
+**Automate Inc 1:** When enabled, the *Increment 1* button is clicked automatically. This automater purchases an *Increment 1* level as soon as you have the Increment required.
 ***
 
 **Automate Inc 3:** When enabled, the *Increment 3* button is clicked automatically. This automater purchases an *Increment 3* level as soon as you have the Increment required.

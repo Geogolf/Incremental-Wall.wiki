@@ -43,19 +43,35 @@
 
 **Automate Inc 3:** When enabled, the *Increment 3* button is clicked automatically. This automater purchases an *Increment 3* level as soon as you have the Increment required.
 ## Scaling
-**Scale 1:** WIP  
-**Scale 2:** WIP  
-**Scale 7:** WIP  
+**Scale 1:** WIP
+***
+  
+**Scale 2:** WIP
+***
+  
+**Scale 7:** WIP
+***
+  
 **Scale 8:** WIP  
 ## Prestige
 ### Upgrades
 **Upgrade 1:** WIP
+***
+
 **Upgrade 2:** WIP
+***
+
 **Upgrade 3:** WIP
 ### Challenges
 **Challenge 1:** WIP
+***
+
 **Challenge 2:** WIP
 ### Pincrements
 **Pincrement 1:** WIP
+***
+
 **Pincrement 2:** WIP
+***
+
 **Pincrement 3:** WIP

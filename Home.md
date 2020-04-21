@@ -53,11 +53,13 @@
 
 **Upgrade 3:** Increases the effect of Increment 3 by +0.033.  
 ### Pincrements
-**Pincrement 1:** .  
+**Note:** Prestige Points gained on Prestige is based on total Increment gained during this Prestige, plus the result of Pincrements.  
 
-**Pincrement 2:** .  
+**Pincrement 1:** Adds to the PP gained on Prestige.  
 
-**Pincrement 3:** .  
+**Pincrement 2:** Multiplies the PP gained on Prestige.  
+
+**Pincrement 3:** Increases the exponent for the PP gained on Prestige.  
 ### Challenges
 **Challenge 1:** Disables all Automation and prevents you from enabling them. Rewarding +15 clicks per second for every Automate.  
 

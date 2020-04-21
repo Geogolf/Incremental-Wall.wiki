@@ -1,71 +1,68 @@
 # Incremental-Wall Wiki
 ## Increments
-**Increment:** Increment/click.  
-**Increment 1:** Adds to *Increment*.  
-**Increment 2:** Multiplies *Increment 1*.  
-**Increment 3:** Increases the Exponent.  
+**Increment:** Increment gained per click.  
+
+**Increment 1:** Adds to the Increment gained per click.  
+
+**Increment 2:** Multiplies the Increment gained per click.  
+
+**Increment 3:** Increases the exponent for the Increment gained per click.  
 ## Options
-**Export:** This feature provides you with an encrypted string to be stored somewhere in case something goes wrong with your game save. It can also help the developers fix your game save in some cases, so remember to keep it somewhere!
-***
+**Save:** Manually saves the game to localStorage. The game automatically saves every second.  
 
-**Import:** This feature allows you to paste the encrypted string you received through exporting and retrieve your game save in case it bugged out or disappeared.
-***
+**Export:** Gives you the encrypted version of the game's data. Copy and paste this somewhere safe in case you lose your progress.  
 
-**Reset:** This feature should not be used unless you want to restart the game completely. In other words, it resets your game completely by wiping your save.
-***
-  
-**Discord:** This button will redirect you to the 'Geo Hub' discord server where you can interact with the developers, testers and players. If you want to know what is happening with Incremental Wall at all times, this is a must!
-***
-  
-**How to Play:** (NOTE: This button does not provide you with any information at the moment. It is a WIP) WIP 
-***
- 
-**Changelog:** This button will redirect you to a new tab that shows the update notes for Incremental Wall. This is useful for keeping up to date with what the developers are working on, and what has been added, changed, fixed or removed from the game.
-***
+**Import:** Paste the encrypted data obtained from exporting and paste it here to wipe the current save and load the imported data.  
 
-**Stats:** This feature toggles game save statistics. It allows you to see many different aspects of your game save update in real-time, such as your total Increment collected and your total Prestige Points.
+**Reset:** By default, a confirmation dialog will appear asking if you want to reset. This completely wipes your save giving you a fresh start to the game with no way to undo.  
 
+**Discord:** Opens a new tab inviting you to join the official discord server. If you want to tell the developers or the staff team anything, here is where you get direct access. Information and spoilers about the upcoming updates are posted on the discord.  
+
+**Wiki:** Opens a new tab directing you to the wiki (this page). Find tons of information about how to play the game here.  
+
+**Changelog:** Opens a new tab directing you to the changelog. See the whole history of the game's updates here.  
+
+**Stats:** Toggles the game statistics. See your progress in the game update in real-time.  
 ## Automation
-**Automate Inc:** When enabled, the *Increment* button is clicked automatically. The speed at which it is clicked depends on your *Challenge 1* level. The base speed is 41ms or 25 clicks/second.
-***
+**Auto Increment:** Toggles automation for the "Increment" button, clicking the button at a rate that is displayed on the button. The hotkey to enable/disable each Automate is displayed on the button.  
 
-**Automate Inc 1:** When enabled, the *Increment 2* button is clicked automatically. This automater only purchases an *Increment 2* level once you have 10x the amount of Increment required. 
-***
+**Auto Increment 1:** Toggles automation for the "Increment 1" button. This Automate buys Increment 1 when the cost is less than or equal to 10% of your current Increment.  
 
-**Automate Inc 1:** When enabled, the *Increment 1* button is clicked automatically. This automater purchases an *Increment 1* level as soon as you have the Increment required.
-***
+**Auto Increment 2:** Toggles automation for the "Increment 2" button.  
 
-**Automate Inc 3:** When enabled, the *Increment 3* button is clicked automatically. This automater purchases an *Increment 3* level as soon as you have the Increment required.
+**Auto Increment 3:** Toggles automation for the "Increment 3" button.  
+
+**Auto Auto-Inc:** When enabled, start each Prestige with "Auto Increment" enabled. The hotkey to enable/disable each Tier-2 Automate is displayed on each button.  
+
+**Auto Auto-Inc 1:** When enabled, start each Prestige with "Auto Increment 1" enabled.  
+
+**Auto Auto-Inc 2:** When enabled, start each Prestige with "Auto Increment 2" enabled.  
+
+**Auto Auto-Inc 3:** When enabled, start each Prestige with "Auto Increment 3" enabled.  
 ## Scaling
-**Scale 1:** WIP
-***
-  
-**Scale 2:** WIP
-***
-  
-**Scale 7:** WIP
-***
-  
-**Scale 8:** WIP  
+**Scale 1:** Decreases the cost scaling of Increment 1 by the following formula (2^(x*log(8-n))/y) where n = Scale 1's level.  
+
+**Scale 2:** Decreases the cost scaling of Increment 2 by the following formula (10^((10-n)^x) where n = Scale 2's level.  
+
+**Scale 3:** Decreases the cost scaling of Increment 3 by the following formula ((10-(0.2*n))^x) where n = Scale 3's level.  
 ## Prestige
 ### Upgrades
-**Upgrade 1:** WIP
-***
+**Upgrade 1:** Increases the effect of Increment 1 by +1.  
 
-**Upgrade 2:** WIP
-***
+**Upgrade 2:** Increases the effect of Increment 2 by +1.  
 
-**Upgrade 3:** WIP
-### Challenges
-**Challenge 1:** WIP
-***
-
-**Challenge 2:** WIP
+**Upgrade 3:** Increases the effect of Increment 3 by +0.033.  
 ### Pincrements
-**Pincrement 1:** WIP
-***
+**Pincrement 1:** .  
 
-**Pincrement 2:** WIP
-***
+**Pincrement 2:** .  
 
-**Pincrement 3:** WIP
+**Pincrement 3:** .  
+### Challenges
+**Challenge 1:** Disables all Automation and prevents you from enabling them. Rewarding +15 clicks per second for every Automate.  
+
+**Challenge 2:** Refunds all Upgrades and prevents you from buying them. Rewarding +1 max Upgrade level for all Upgrades.  
+
+**Challenge 3:** All Increment's costs are multiplied by 10,000. Rewarded with a reduction in Increment cost, applied before cost scales.  
+
+**Challenge 4:** After buying any Increment, increase the cost of all Increments by the following formula (1+(0.069^(n+1))) where n = number of Challenge 4 completions.  

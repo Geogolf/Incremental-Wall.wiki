@@ -82,7 +82,7 @@
 **Challenge 4:** After buying any Increment, increase the cost of all Increments by the following formula (1+(0.069^(n+1))) where n = number of Challenge 4 completions.  
 ## Ascension
 ### Boosts
-**--Increment Boosts**
+_Increment Boosts_
 **Inc Boost 1:** .  
 
 **Inc Boost 2:** .  

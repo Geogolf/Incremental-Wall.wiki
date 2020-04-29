@@ -80,3 +80,11 @@
 **Challenge 3:** All Increment's costs are multiplied by 10,000. Rewarded with a reduction in Increment cost, applied before cost scales.  
 
 **Challenge 4:** After buying any Increment, increase the cost of all Increments by the following formula (1+(0.069^(n+1))) where n = number of Challenge 4 completions.  
+## Ascension
+### Boosts
+**--Increment Boosts**
+**Inc Boost 1:** .  
+
+**Inc Boost 2:** .  
+
+**Inc Boost 3:** . 
